@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Noir",
+  "description": "An immersive, high-fidelity dark-themed streaming and movie details app featuring '插翅难飞' and '龙破九天'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
